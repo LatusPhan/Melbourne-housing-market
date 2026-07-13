@@ -1,0 +1,12 @@
+# Data
+data/processed/*
+!data/processed/.gitkeep
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db

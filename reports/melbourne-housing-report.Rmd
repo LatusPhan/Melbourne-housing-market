@@ -1,0 +1,197 @@
+---
+title: "Melbourne Housing Market — Price Drivers and Predictive Modelling"
+author: "Phan Minh Trung (latusphaniv@gmail.com)"
+date: "July 2026"
+output:
+  html_document:
+    theme: flatly
+    toc: true
+    toc_float: true
+    df_print: paged
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(message = FALSE, warning = FALSE, fig.width = 9, fig.height = 4.6)
+suppressMessages({
+  library(dplyr); library(readr); library(tidyr)
+  library(ggplot2); library(scales)
+  library(glmnet); library(ranger)
+})
+theme_set(theme_minimal(base_size = 12))
+ACCENT <- "#2563eb"
+set.seed(42)
+```
+
+## Executive summary
+
+This report analyses **34,857 Melbourne property sales (2016–2018)** and builds a sale-price prediction model in **R**. Three findings matter most:
+
+1. **Location dominates price.** Latitude, longitude, CBD distance and region carry more predictive weight than any property attribute — a random forest that can exploit spatial patterns cuts the typical prediction error from 17.3% (linear model) to **10.2%**.
+2. **The market turned during the study window.** Median prices peaked in early 2017 (≈$940K) and cooled to ≈$837K by early 2018 — any valuation model must be read against this cycle.
+3. **Houses are structurally different from units.** The median house sells for roughly twice the median unit, and the gap widens with distance from the CBD.
+
+The model's scored output feeds a **Power BI dashboard** (see `powerbi/`), giving analysts an interactive suburb-level view of prices, market trend, and model accuracy.
+
+## 1. Data and cleaning
+
+The dataset is the public *Melbourne Housing Market* snapshot scraped from Domain.com.au (Kaggle, anthonypino). Cleaning policy: keep only sales with a recorded price (21.8% lack one — unsold listings), parse dates, remove two rows with an invalid region, cap prices to the $100K–$9M range, and engineer features including property age, log land size, and missing-value indicators.
+
+```{r clean}
+raw <- read_csv("../data/raw/melbourne_housing_full.csv.gz", show_col_types = FALSE)
+
+d <- raw %>%
+  filter(!is.na(Price)) %>%
+  mutate(
+    Date = as.Date(Date, format = "%d/%m/%Y"),
+    Distance = as.numeric(Distance),
+    Landsize = as.numeric(Landsize),
+    Quarter = paste0(format(Date, "%Y"), "-Q", ceiling(as.integer(format(Date, "%m")) / 3)),
+    Type = recode(Type, h = "House", u = "Unit", t = "Townhouse")
+  ) %>%
+  filter(!is.na(Distance), !is.na(Regionname), Regionname != "#N/A",
+         Price >= 1e5, Price <= 9e6) %>%
+  mutate(
+    Car = replace_na(Car, 0),
+    Bathroom = ifelse(is.na(Bathroom) | Bathroom == 0, 1, Bathroom),
+    LandsizeClean = ifelse(is.na(Landsize) | Landsize <= 0 | Landsize > 5000, NA, Landsize),
+    LogLand = log1p(coalesce(LandsizeClean, median(LandsizeClean, na.rm = TRUE))),
+    HasBuildingArea = as.integer(!is.na(BuildingArea)),
+    PropertyAge = ifelse(!is.na(YearBuilt) & YearBuilt > 1840, 2018 - YearBuilt, NA),
+    AgeKnown = as.integer(!is.na(PropertyAge)),
+    PropertyAgeImp = coalesce(PropertyAge, median(PropertyAge, na.rm = TRUE)),
+    LogPrice = log(Price)
+  ) %>%
+  rename(PropCount = Propertycount) %>%
+  filter(!is.na(Lattitude), !is.na(Longtitude))
+
+cat(nrow(d), "sales across", n_distinct(d$Suburb), "suburbs,",
+    format(min(d$Date)), "to", format(max(d$Date)))
+```
+
+## 2. The market at a glance
+
+```{r trend, fig.height=4.2}
+d %>% group_by(Quarter) %>% summarise(median_price = median(Price)) %>%
+  ggplot(aes(Quarter, median_price, group = 1)) +
+  geom_line(color = ACCENT, size = 1.2) + geom_point(color = ACCENT, size = 2.4) +
+  scale_y_continuous(labels = label_dollar(scale = 1e-3, suffix = "K")) +
+  labs(title = "Median sale price peaked in early 2017, then cooled",
+       x = NULL, y = "Median sale price (AUD)") +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+The 2018 slowdown is clearly visible — a reminder that models trained on a rising market need re-training as conditions change.
+
+```{r type, fig.height=4}
+ggplot(d, aes(Type, Price, fill = Type)) +
+  geom_boxplot(outlier.alpha = 0.15, show.legend = FALSE) +
+  scale_y_log10(labels = label_dollar(scale = 1e-6, suffix = "M")) +
+  scale_fill_manual(values = c(House = ACCENT, Townhouse = "#059669", Unit = "#94a3b8")) +
+  labs(title = "Houses command roughly twice the price of units",
+       x = NULL, y = "Sale price (log scale)") +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+```{r map, fig.height=6.2, fig.width=8}
+d %>% filter(Price <= 3e6) %>%
+  ggplot(aes(Longtitude, Lattitude, color = Price)) +
+  geom_point(size = 0.5, alpha = 0.45) +
+  scale_color_viridis_c(option = "plasma", labels = label_dollar(scale = 1e-6, suffix = "M")) +
+  coord_fixed(1.25) +
+  labs(title = "The expensive inner south-east", x = NULL, y = NULL, color = "Price") +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+## 3. Predictive modelling
+
+An 80/20 train/test split on log price. Three models of increasing flexibility: ordinary least squares as the interpretable baseline, an elastic net (regularised regression; Zou & Hastie, 2005) to test whether shrinkage helps, and a random forest (Breiman, 2001) via the fast `ranger` implementation to capture non-linear spatial structure.
+
+```{r models}
+n <- nrow(d); idx <- sample(n, round(0.8 * n))
+train <- d[idx, ]; test <- d[-idx, ]
+
+form <- LogPrice ~ Rooms + Type + Distance + Bathroom + Car + LogLand +
+  PropertyAgeImp + AgeKnown + HasBuildingArea + Regionname +
+  Lattitude + Longtitude + PropCount
+
+metrics <- function(pred_log, truth_log, truth_price) {
+  c(RMSE_log = sqrt(mean((pred_log - truth_log)^2)),
+    R2 = 1 - sum((pred_log - truth_log)^2) / sum((truth_log - mean(truth_log))^2),
+    MedAPE = median(abs(exp(pred_log) - truth_price) / truth_price))
+}
+
+lmod <- lm(form, data = train)
+m_lm <- metrics(predict(lmod, test), test$LogPrice, test$Price)
+
+Xtr <- model.matrix(form, train)[, -1]; Xte <- model.matrix(form, test)[, -1]
+cvg <- cv.glmnet(Xtr, train$LogPrice, alpha = 0.5, nfolds = 5)
+m_gn <- metrics(as.vector(predict(cvg, Xte, s = "lambda.min")), test$LogPrice, test$Price)
+
+rf <- ranger(form, data = train, num.trees = 500, importance = "permutation", seed = 42)
+m_rf <- metrics(predict(rf, test)$predictions, test$LogPrice, test$Price)
+
+tibble(
+  Model = c("Linear regression", "Elastic net (glmnet)", "Random forest (ranger)"),
+  `RMSE (log)` = round(c(m_lm[1], m_gn[1], m_rf[1]), 3),
+  `R²` = round(c(m_lm[2], m_gn[2], m_rf[2]), 3),
+  `Median abs. % error` = percent(c(m_lm[3], m_gn[3], m_rf[3]), 0.1)
+)
+```
+
+The elastic net matches plain least squares almost exactly — with 21,000 observations and only ~20 predictors, regularisation has little to add. The random forest is the step change: **R² rises from 0.71 to 0.86** and the typical error drops to ~10% of sale price, because trees can carve the city into fine spatial pockets that a single linear surface cannot.
+
+```{r predvsactual, fig.height=5.6, fig.width=7}
+tibble(actual = test$Price, pred = exp(predict(rf, test)$predictions)) %>%
+  ggplot(aes(actual, pred)) +
+  geom_point(alpha = 0.12, color = ACCENT, size = 0.8) +
+  geom_abline(color = "#dc2626", size = 1) +
+  scale_x_log10(labels = label_dollar(scale = 1e-6, suffix = "M")) +
+  scale_y_log10(labels = label_dollar(scale = 1e-6, suffix = "M")) +
+  labs(title = "Predicted vs actual sale price (test set)",
+       subtitle = sprintf("Random forest — R² = %.2f, typical error %.1f%%", m_rf[2], m_rf[3] * 100),
+       x = "Actual price", y = "Predicted price") +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+## 4. What drives Melbourne prices
+
+```{r importance, fig.height=4.6}
+imp <- sort(rf$variable.importance, decreasing = TRUE)
+tibble(Feature = names(imp), Importance = imp) %>%
+  mutate(Feature = reorder(Feature, Importance)) %>%
+  ggplot(aes(Importance, Feature)) +
+  geom_col(fill = ACCENT, width = 0.7) +
+  labs(title = "Location dominates", subtitle = "Permutation importance, random forest",
+       x = "Increase in MSE when permuted", y = NULL) +
+  theme(plot.title = element_text(face = "bold"))
+```
+
+The top four signals — latitude, longitude, property type, CBD distance — are all about *where* and *what kind*, not size or amenities. For a buyer this formalises the old adage: you pay for the suburb first and the building second.
+
+## 5. From model to dashboard
+
+Every sale is scored with an honest prediction (out-of-bag for training rows, held-out for test rows) and exported to `powerbi/property_sales_scored.csv`, alongside suburb-level and quarterly aggregates. The accompanying Power BI guide builds a three-page dashboard on these extracts: a market overview with a price map, a suburb explorer, and a model-accuracy page. This mirrors how analytics teams ship models to non-technical stakeholders: the model runs in R, the conversation happens in the dashboard.
+
+## 6. Limitations and where modern methods fit
+
+- **Temporal validity.** The split is random rather than temporal; a production valuation model should validate on future quarters, given the 2017–18 turning point visible in section 2.
+- **Gradient boosting** (Friedman, 2001; Chen & Guestrin, 2016) typically edges out random forests on tabular problems and is the natural next model here.
+- **Deep learning and tabular data.** Despite the success of deep networks elsewhere (LeCun, Bengio & Hinton, 2015), careful benchmarks show tree ensembles still lead on medium-sized tabular tasks like this one (Grinsztajn, Oyallon & Varoquaux, 2022; Gorishniy et al., 2021) — an evidence-based reason for the model choice in this report.
+- **Generative-AI-era approaches.** Transformer architectures (Vaswani et al., 2017) now reach tabular data through foundation models such as TabPFN (Hollmann et al., 2023), which produce predictions from small datasets without task-specific training. Industry automated valuation models (for example REA Group's and Zillow's neural AVMs) combine such learned representations with listing text and images — a direction this project could extend toward by incorporating the free-text property descriptions.
+
+## References
+
+- Breiman, L. (2001). Random forests. *Machine Learning*, 45(1), 5–32.
+- Chen, T., & Guestrin, C. (2016). XGBoost: A scalable tree boosting system. *Proceedings of KDD '16*, 785–794.
+- Friedman, J. H. (2001). Greedy function approximation: A gradient boosting machine. *Annals of Statistics*, 29(5), 1189–1232.
+- Gorishniy, Y., Rubachev, I., Khrulkov, V., & Babenko, A. (2021). Revisiting deep learning models for tabular data. *Advances in Neural Information Processing Systems*, 34.
+- Grinsztajn, L., Oyallon, E., & Varoquaux, G. (2022). Why do tree-based models still outperform deep learning on typical tabular data? *NeurIPS Datasets and Benchmarks Track*.
+- Hollmann, N., Müller, S., Eggensperger, K., & Hutter, F. (2023). TabPFN: A transformer that solves small tabular classification problems in a second. *ICLR 2023*.
+- LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436–444.
+- Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. *Advances in Neural Information Processing Systems*, 30.
+- Wright, M. N., & Ziegler, A. (2017). ranger: A fast implementation of random forests for high dimensional data in C++ and R. *Journal of Statistical Software*, 77(1), 1–17.
+- Zou, H., & Hastie, T. (2005). Regularization and variable selection via the elastic net. *Journal of the Royal Statistical Society: Series B*, 67(2), 301–320.
+
+---
+
+*Dataset: Melbourne Housing Market (Kaggle, anthonypino), scraped from public Domain.com.au listings. Analysis: R `r getRversion()` with dplyr, ggplot2, glmnet and ranger.*

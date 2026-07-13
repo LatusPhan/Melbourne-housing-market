@@ -1,0 +1,339 @@
+Suburb,Region,Sales,MedianPrice,MedianPredicted,TypicalErrorPct,Latitude,Longitude
+Abbotsford,Northern Metropolitan,77,1135000,1171997,11.8,-37.80309,144.9964
+Aberfeldie,Western Metropolitan,58,1338000,1234638.5,14.899999999999999,-37.759365,144.89799499999998
+Airport West,Western Metropolitan,102,790000,785143,7.300000000000001,-37.72272,144.87928499999998
+Albanvale,Western Metropolitan,9,540000,566037,7.5,-37.74485,144.77009
+Albert Park,Southern Metropolitan,85,1900000,1830290,13.1,-37.8443,144.95333
+Albion,Western Metropolitan,53,660000,674924,9.1,-37.7801,144.8175
+Alphington,Northern Metropolitan,45,1550000,1456800,12.4,-37.7791,145.03012
+Altona,Western Metropolitan,92,840000,795123.5,11.2,-37.86750000000001,144.819155
+Altona Meadows,Western Metropolitan,24,651250,668093.5,9.149999999999999,-37.878705,144.7815
+Altona North,Western Metropolitan,79,830000,824389,8.5,-37.83442,144.85
+Ardeer,Western Metropolitan,21,620000,649129,5,-37.77881,144.80053
+Armadale,Southern Metropolitan,113,1285000,1221915,13.8,-37.8566,145.0185
+Ascot Vale,Western Metropolitan,176,1050000,1106763,11.4,-37.7761,144.91424
+Ashburton,Southern Metropolitan,75,1665000,1677350,12,-37.86783,145.0797
+Ashwood,Southern Metropolitan,66,1212500,1326819.5,10.35,-37.86591,145.10399999999998
+Aspendale,South-Eastern Metropolitan,17,1000000,1033480,13.7,-38.02357,145.10181
+Aspendale Gardens,South-Eastern Metropolitan,15,885000,980716,11.7,-38.0204,145.12268
+Attwood,Northern Metropolitan,11,805000,783897,9.6,-37.6712,144.88902
+Avondale Heights,Western Metropolitan,113,800000,796707,9.7,-37.76063,144.859
+Bacchus Marsh,Western Victoria,4,431000,457334.5,16.4,-37.670755,144.435605
+Balaclava,Southern Metropolitan,38,660750,657248,14.4,-37.871135,144.99586
+Balwyn,Southern Metropolitan,158,2002500,1938912.5,12.350000000000001,-37.809,145.081
+Balwyn North,Southern Metropolitan,231,1760000,1855409,12,-37.7938,145.0865
+Bayswater,Eastern Metropolitan,27,813000,792045,8.3,-37.84896,145.25804
+Bayswater North,Eastern Metropolitan,14,754000,785909.5,7.2,-37.826355,145.28223
+Beaconsfield,Eastern Victoria,2,603500,684358,13.2,-38.051410000000004,145.377015
+Beaconsfield Upper,Eastern Victoria,2,719500,774874.5,8.200000000000001,-38.0039,145.410375
+Beaumaris,Southern Metropolitan,60,1735000,1610621,11.6,-37.982345,145.03866
+Bellfield,Eastern Metropolitan,22,812500,849804.5,8.399999999999999,-37.752475000000004,145.03951
+Bentleigh,Southern Metropolitan,207,1328000,1367914,11.3,-37.92441,145.04078
+Bentleigh East,Southern Metropolitan,353,1160000,1193101,8.5,-37.9209,145.0686
+Berwick,Eastern Victoria,36,757500,734398,9.3,-38.034415,145.34346499999998
+Black Rock,Southern Metropolitan,22,1467500,1432879.5,14.45,-37.97361,145.01850000000002
+Blackburn,Eastern Metropolitan,47,1370000,1333206,11.1,-37.82378,145.14992
+Blackburn North,Eastern Metropolitan,30,1180000,1236244.5,7.85,-37.80547,145.156
+Blackburn South,Eastern Metropolitan,32,1126000,1161268,10.45,-37.836,145.148805
+Bonbeach,South-Eastern Metropolitan,10,998000,941471.5,8.45,-38.06503,145.12577499999998
+Boronia,Eastern Metropolitan,32,780000,802551.5,5.75,-37.85624,145.28617
+Botanic Ridge,South-Eastern Metropolitan,1,750000,705566,5.9,-38.1452,145.2512
+Box Hill,Eastern Metropolitan,72,1421000,1366214.5,13.6,-37.82459,145.12754
+Braybrook,Western Metropolitan,61,760000,753652,6.1,-37.785,144.852
+Briar Hill,Eastern Metropolitan,17,780000,815461,9.1,-37.7063,145.12184
+Brighton,Southern Metropolitan,246,1900000,1773635,14.9,-37.910849999999996,144.9984
+Brighton East,Southern Metropolitan,201,1650000,1709353,12.3,-37.9177,145.0164
+Broadmeadows,Northern Metropolitan,60,584000,584452.5,8.600000000000001,-37.6856,144.92574000000002
+Brookfield,Western Victoria,3,456000,473027,7,-37.69635,144.55433
+Brooklyn,Western Metropolitan,14,642500,735132,16.2,-37.821085,144.843125
+Brunswick,Northern Metropolitan,310,1010500,1030518,11.7,-37.76445,144.963215
+Brunswick East,Northern Metropolitan,117,950000,1009142,10.1,-37.7721,144.9751
+Brunswick West,Northern Metropolitan,147,910000,1011063,12.1,-37.76285,144.9434
+Bulla,Western Metropolitan,1,665000,556082,16.4,-37.6353,144.8013
+Bulleen,Eastern Metropolitan,95,1207000,1212566,8.9,-37.77163,145.09138
+Bullengarook,Northern Victoria,5,865000,753709,16.9,-37.4765,144.513
+Bundoora,Northern Metropolitan,100,783000,779247.5,7.75,-37.6964,145.062585
+Burnley,Northern Metropolitan,9,1202500,1235006,12.2,-37.8289,145.0089
+Burnside,Western Metropolitan,5,657500,635948,3.3,-37.7484,144.74708
+Burnside Heights,Western Metropolitan,8,598000,601853.5,9.7,-37.732974999999996,144.757105
+Burwood,Southern Metropolitan,111,1337500,1389123,10.2,-37.85156,145.10968
+Burwood East,Eastern Metropolitan,34,1100000,1095084.5,10.600000000000001,-37.854065,145.14389
+Cairnlea,Western Metropolitan,16,671000,643428,3.45,-37.759125,144.78308
+Camberwell,Southern Metropolitan,198,1855000,1830034,11.55,-37.84098,145.07184999999998
+Campbellfield,Northern Metropolitan,10,598500,617174,17.65,-37.678264999999996,144.961825
+Canterbury,Southern Metropolitan,72,2075000,1906156.5,14.35,-37.824775,145.075165
+Carlton,Northern Metropolitan,64,997500,989305,14.1,-37.7979,144.97025
+Carlton North,Northern Metropolitan,65,1400000,1401698,14.3,-37.7852,144.97302
+Carnegie,Southern Metropolitan,171,896000,903762,10.3,-37.8933,145.0567
+Caroline Springs,Western Metropolitan,17,585000,584132,8.7,-37.73531,144.73543
+Carrum,South-Eastern Metropolitan,15,712500,739800,8.6,-38.07509,145.13036
+Carrum Downs,South-Eastern Metropolitan,20,551250,618994,10.8,-38.103875,145.188305
+Caulfield,Southern Metropolitan,13,638000,685433,8.6,-37.8864,145.0302
+Caulfield East,Southern Metropolitan,11,1335000,1549759,25.2,-37.884,145.0462
+Caulfield North,Southern Metropolitan,42,660000,670296,12.8,-37.868025,145.02325000000002
+Caulfield South,Southern Metropolitan,70,1301750,1356574,10.149999999999999,-37.89533,145.02224999999999
+Chadstone,Southern Metropolitan,51,965000,1047166,13,-37.88093,145.10199
+Chelsea,South-Eastern Metropolitan,18,857500,862279.5,14.649999999999999,-38.046735,145.11879
+Chelsea Heights,South-Eastern Metropolitan,14,728500,787086.5,7.1,-38.04579,145.13483000000002
+Cheltenham,Southern Metropolitan,108,1100000,1074277,11.05,-37.96574,145.06700999999998
+Chirnside Park,Eastern Victoria,6,797500,765091.5,11.45,-37.755925000000005,145.321885
+Clarinda,South-Eastern Metropolitan,15,883300,1002691,11.1,-37.93764,145.1054
+Clayton,South-Eastern Metropolitan,22,1139000,1168115.5,10.2,-37.920429999999996,145.1207
+Clayton South,South-Eastern Metropolitan,26,855000,907326.5,8.850000000000001,-37.93663,145.12102499999997
+Clifton Hill,Northern Metropolitan,90,1315000,1279444.5,13.35,-37.791615,144.99795999999998
+Clyde North,Eastern Victoria,1,575000,599123,4.2,-38.11245,145.32485
+Coburg,Northern Metropolitan,268,930500,928703.5,11,-37.74532,144.96208000000001
+Coburg North,Northern Metropolitan,89,815000,837462,8.3,-37.72848,144.97023
+Coldstream,Eastern Victoria,1,630000,793748,26,-37.7246,145.3846
+Collingwood,Northern Metropolitan,73,945000,1006559,11.4,-37.79853,144.98808
+Coolaroo,Northern Metropolitan,9,460000,503303,6.9,-37.66351,144.93204
+Craigieburn,Northern Metropolitan,170,564000,562805,6.1,-37.587815,144.91827
+Cranbourne,South-Eastern Metropolitan,10,617500,681426,11.6,-38.099725,145.282265
+Cranbourne North,South-Eastern Metropolitan,3,645000,692589,7.4,-38.07898,145.3165
+Cranbourne West,South-Eastern Metropolitan,3,530000,628052,9,-38.10646,145.26263
+Cremorne,Northern Metropolitan,33,1015000,1062906,11.8,-37.8282,144.992
+Croydon,Eastern Metropolitan,76,863500,910709.5,10.3,-37.793490000000006,145.286605
+Croydon Hills,Eastern Metropolitan,10,980000,951113,6.45,-37.778634999999994,145.26482499999997
+Croydon North,Eastern Metropolitan,16,846000,905266,12.95,-37.767815,145.2855
+Croydon South,Eastern Metropolitan,9,850000,854435,6.8,-37.8141,145.27655
+Dallas,Northern Metropolitan,28,478944,497310,7.1,-37.668745,144.93781
+Dandenong,South-Eastern Metropolitan,33,611000,668467,17,-37.98383,145.21644
+Dandenong North,South-Eastern Metropolitan,38,647150,686984.5,7.25,-37.954719999999995,145.212165
+Deepdene,Southern Metropolitan,5,2250000,2234001,18.6,-37.81143,145.06792
+Deer Park,Western Metropolitan,31,596000,615533,7.9,-37.76545,144.77133
+Delahey,Western Metropolitan,17,585000,608140,5.8,-37.71711,144.77043
+Derrimut,Western Metropolitan,13,748000,705127,6.3,-37.78908,144.76019
+Diamond Creek,Northern Victoria,20,750000,732741.5,9.15,-37.676249999999996,145.156995
+Diggers Rest,Western Metropolitan,8,460000,501397,9.100000000000001,-37.62355,144.7114
+Dingley Village,South-Eastern Metropolitan,41,880000,906633,7.1,-37.98146,145.12834
+Docklands,Southern Metropolitan,3,800000,957781,18,-37.8141,144.9433
+Doncaster,Eastern Metropolitan,147,1325000,1335779,8.8,-37.78457,145.1248
+Doncaster East,Eastern Metropolitan,91,1320000,1321051,9.8,-37.78612,145.15866
+Donvale,Eastern Metropolitan,30,1122500,1125568,10.100000000000001,-37.797195,145.181045
+Doreen,Northern Victoria,31,550000,558274,9,-37.6038,145.1229
+Doveton,South-Eastern Metropolitan,16,521500,610456,19.4,-37.99444,145.23517
+Eaglemont,Eastern Metropolitan,33,1867000,1689580,10.7,-37.7623,145.05962
+East Melbourne,Northern Metropolitan,25,900000,760926,30.6,-37.81525,144.9861
+Edithvale,South-Eastern Metropolitan,22,885000,902948.5,7.949999999999999,-38.038174999999995,145.116975
+Elsternwick,Southern Metropolitan,80,1395000,1483965,11.6,-37.88575,145.008505
+Eltham,Eastern Metropolitan,58,930000,962453,10.05,-37.71312,145.153815
+Eltham North,Eastern Metropolitan,18,900500,915154.5,8.05,-37.701004999999995,145.141475
+Elwood,Southern Metropolitan,159,720000,683227,11.6,-37.88014,144.9874
+Emerald,Eastern Victoria,3,655000,672994,16.9,-37.93064,145.44327
+Endeavour Hills,South-Eastern Metropolitan,22,676250,716447,6.35,-37.977965,145.26344
+Epping,Northern Metropolitan,126,600000,599420,6.5,-37.64102,145.035905
+Essendon,Western Metropolitan,286,1137000,1133538.5,11.9,-37.75004,144.909165
+Essendon North,Western Metropolitan,32,805500,837437.5,10.6,-37.738,144.901315
+Essendon West,Western Metropolitan,33,1115000,1052386,15.9,-37.75228,144.8858
+Eumemmerring,South-Eastern Metropolitan,1,703000,844279,20.1,-37.99841,145.24571
+Eynesbury,Western Victoria,1,700000,554764,20.7,-37.7941,144.5504
+Fairfield,Northern Metropolitan,58,1210000,1335317.5,12.65,-37.77445,145.01815
+Fawkner,Northern Metropolitan,158,675000,694442,9.4,-37.706554999999994,144.96765
+Ferntree Gully,Eastern Metropolitan,50,772500,797005.5,6.199999999999999,-37.884205,145.27552500000002
+Ferny Creek,Eastern Victoria,1,690000,699852,1.4,-37.8773,145.3286
+Fitzroy,Northern Metropolitan,81,1260000,1116744,12.6,-37.79751,144.9804
+Fitzroy North,Northern Metropolitan,131,1321000,1302593,12.8,-37.7835,144.9824
+Flemington,Northern Metropolitan,79,950000,994385,10.5,-37.7845,144.92885
+Footscray,Western Metropolitan,179,775000,852497,11.5,-37.79592,144.8913
+Forest Hill,Eastern Metropolitan,46,1061250,1073550,10.95,-37.83834,145.170925
+Frankston,South-Eastern Metropolitan,74,650000,678022,10.15,-38.147005,145.14459499999998
+Frankston North,Eastern Victoria,12,496500,572571,17.45,-38.122794999999996,145.15438
+Frankston South,South-Eastern Metropolitan,37,881000,885975,9.2,-38.16457,145.1208
+Gardenvale,Southern Metropolitan,8,1066500,1531099.5,12.899999999999999,-37.898455,145.00955
+Gisborne,Northern Victoria,17,690000,703708,20.1,-37.49666,144.59455
+Gisborne South,Northern Victoria,2,1140000,782050.5,29.55,-37.545559999999995,144.614735
+Gladstone Park,Western Metropolitan,47,653000,669945,5.8,-37.68662,144.89133
+Glen Huntly,Southern Metropolitan,23,635000,636233,20.5,-37.8904,145.0438
+Glen Iris,Southern Metropolitan,252,1700000,1734974.5,12.1,-37.85577,145.064255
+Glen Waverley,Eastern Metropolitan,109,1296000,1316939,11.5,-37.88425,145.16531
+Glenroy,Northern Metropolitan,226,686750,711881,8.45,-37.70215,144.92419999999998
+Gowanbrae,Western Metropolitan,36,740500,762412,9.15,-37.70443,144.8976
+Greensborough,Northern Metropolitan,95,838000,816209,6.7,-37.70267,145.1011
+Greenvale,Northern Metropolitan,59,730000,733564,8.7,-37.64203,144.89113
+Hadfield,Northern Metropolitan,80,727500,742042.5,6.5,-37.709535,144.94443
+Hallam,South-Eastern Metropolitan,9,645000,689918,4.9,-38.00128,145.2709
+Hampton,Southern Metropolitan,173,1680000,1601667,13.5,-37.938,145.01
+Hampton East,Southern Metropolitan,45,1175000,1212542,9.7,-37.93858,145.03043
+Hampton Park,South-Eastern Metropolitan,5,622000,653061,10,-38.03378,145.2621
+Hawthorn,Southern Metropolitan,239,1080000,1190398,15.3,-37.82215,145.03153
+Hawthorn East,Southern Metropolitan,152,1544000,1523426.5,12.2,-37.82995,145.0514
+Healesville,Northern Victoria,2,688000,675648.5,1.75,-37.649525,145.525025
+Heatherton,South-Eastern Metropolitan,3,790000,908699,12.9,-37.95266,145.08088
+Heathmont,Eastern Metropolitan,39,932000,936825,9.8,-37.83058,145.24246
+Heidelberg,Eastern Metropolitan,67,920000,965297,9.5,-37.75113,145.06743
+Heidelberg Heights,Eastern Metropolitan,100,741800,779888,11.75,-37.741699999999994,145.05327
+Heidelberg West,Eastern Metropolitan,95,686000,712225,11.5,-37.7392,145.0409
+Highett,Southern Metropolitan,70,1249500,1286897.5,9.149999999999999,-37.94934,145.03556
+Hillside,Western Metropolitan,56,655250,680348,7.65,-37.691069999999996,144.74596
+Hoppers Crossing,Western Metropolitan,139,555000,565436,6.8,-37.86833,144.69103
+Hughesdale,Southern Metropolitan,43,1200000,1187156,13.5,-37.8996,145.0811
+Huntingdale,Southern Metropolitan,10,1086900,1140245,6.6,-37.90743500000001,145.10858000000002
+Hurstbridge,Northern Victoria,2,695000,713429,3.0500000000000003,-37.63763,145.20038
+Ivanhoe,Eastern Metropolitan,131,1200000,1182720,13.2,-37.7643,145.04129
+Ivanhoe East,Eastern Metropolitan,36,1740000,1688490,11.6,-37.774119999999996,145.057885
+Jacana,Northern Metropolitan,38,564500,560934.5,7.9,-37.687675,144.91107499999998
+Kalkallo,Northern Metropolitan,1,615000,610754,0.7,-37.5304,144.94824
+Kealba,Western Metropolitan,27,587000,610703,8.6,-37.7358,144.825
+Keilor,Western Metropolitan,18,777500,702394.5,12.8,-37.71878,144.82492000000002
+Keilor Downs,Western Metropolitan,34,681500,696540.5,4.15,-37.72095,144.807685
+Keilor East,Western Metropolitan,176,824000,804512.5,9.05,-37.743165000000005,144.866425
+Keilor Lodge,Western Metropolitan,4,646500,659268,4.35,-37.698750000000004,144.79771499999998
+Keilor Park,Western Metropolitan,29,700000,723161,10.2,-37.72255,144.85739
+Kensington,Northern Metropolitan,146,851000,934705.5,10.45,-37.792955,144.9276
+Kew,Southern Metropolitan,239,1720000,1749470,14,-37.80488,145.03834
+Kew East,Southern Metropolitan,73,1775000,1782697,9.5,-37.7936,145.0528
+Keysborough,South-Eastern Metropolitan,26,770000,757290.5,6.800000000000001,-37.990335,145.164575
+Kilsyth,Eastern Metropolitan,16,733750,740516.5,7.699999999999999,-37.799835,145.31885499999999
+Kings Park,Western Metropolitan,14,562500,613886.5,9.649999999999999,-37.733135000000004,144.773565
+Kingsbury,Northern Metropolitan,22,735500,756277.5,10.05,-37.7145,145.03400499999998
+Kingsville,Western Metropolitan,49,925000,961647,10.3,-37.80857,144.8807
+Knoxfield,Eastern Metropolitan,10,957500,951999.5,7.5,-37.883085,145.250055
+Kooyong,Southern Metropolitan,3,2900000,2281499,25.9,-37.84382,145.0343
+Kurunjang,Northern Victoria,12,377500,422320,16.05,-37.666745000000006,144.59485
+Lalor,Northern Metropolitan,80,675500,661863.5,7.35,-37.668904999999995,145.01803999999998
+Langwarrin,Eastern Victoria,11,635000,669855,17.5,-38.15575,145.1978
+Laverton,Western Metropolitan,5,557500,612966,10.6,-37.86191,144.77406
+Lilydale,Eastern Victoria,4,705000,781783,12.3,-37.76052,145.367855
+Lower Plenty,Eastern Metropolitan,14,890000,869849.5,12.45,-37.72774,145.1189
+Lynbrook,South-Eastern Metropolitan,1,630000,682270,8.3,-38.0542,145.25663
+Lysterfield,South-Eastern Metropolitan,1,730000,739951,1.4,-37.91857,145.27292
+Maidstone,Western Metropolitan,116,723500,753873.5,8.3,-37.785225,144.87484999999998
+Malvern,Southern Metropolitan,93,1985000,1852869,12.9,-37.85892,145.0353
+Malvern East,Southern Metropolitan,182,1590000,1626939,15.2,-37.8757,145.05739999999997
+Maribyrnong,Western Metropolitan,138,894750,939535.5,11.85,-37.773635,144.889855
+McKinnon,Southern Metropolitan,23,1720000,1367020,12.5,-37.90966,145.03656
+Meadow Heights,Northern Metropolitan,42,490000,508261.5,6.7,-37.65123,144.920295
+Melbourne,Northern Metropolitan,50,542500,551723,12.9,-37.812434999999994,144.962715
+Melton,Western Victoria,30,409000,416526.5,11,-37.683785,144.57840499999998
+Melton South,Western Victoria,50,412625,415913,8.05,-37.70484999999999,144.573085
+Melton West,Northern Victoria,28,426750,459136.5,10.8,-37.67557,144.5572
+Mentone,South-Eastern Metropolitan,66,950000,957049,10.95,-37.98021,145.068875
+Mernda,Northern Metropolitan,70,595500,597926.5,9.1,-37.6019,145.08727
+Mickleham,Northern Metropolitan,4,982500,906750,20.15,-37.543805,144.89837
+Middle Park,Southern Metropolitan,49,1920000,1991870,19.9,-37.8507,144.96247
+Mill Park,Northern Metropolitan,130,675000,682129.5,6.449999999999999,-37.666669999999996,145.061055
+Mitcham,Eastern Metropolitan,64,991500,1012875,8.7,-37.816395,145.19844
+Monbulk,Eastern Victoria,1,720000,904299,25.6,-37.87931,145.41288
+Mont Albert,Eastern Metropolitan,50,1593500,1529119.5,16.549999999999997,-37.816685,145.1098
+Montmorency,Eastern Metropolitan,37,900000,918382,9.7,-37.72096,145.12601
+Montrose,Eastern Victoria,1,735000,799072,8.7,-37.81018,145.35396
+Moonee Ponds,Western Metropolitan,207,1205000,1161000,13.2,-37.76763,144.91901
+Moorabbin,Southern Metropolitan,87,1016000,1088316,8.9,-37.9404,145.0474
+Mooroolbark,Eastern Victoria,34,750000,771609,8.05,-37.779435,145.317035
+Mordialloc,South-Eastern Metropolitan,36,1150000,1095880,17.45,-38.00174,145.09359
+Mount Evelyn,Eastern Victoria,4,596500,744319.5,27.6,-37.784255,145.381685
+Mount Waverley,Eastern Metropolitan,133,1400000,1406573,8.4,-37.87677,145.12783
+Mulgrave,South-Eastern Metropolitan,65,900000,969201,7.1,-37.92862,145.17268
+Murrumbeena,Southern Metropolitan,110,1100000,1146670.5,11,-37.895705,145.0709
+Narre Warren,South-Eastern Metropolitan,13,652000,669716,7.1,-38.01706,145.30703
+New Gisborne,Northern Victoria,4,657500,711278,13.149999999999999,-37.465244999999996,144.598145
+Newport,Western Metropolitan,180,975000,1004543,10.55,-37.84315,144.877705
+Niddrie,Western Metropolitan,103,980000,1002527,10.1,-37.74,144.8868
+Noble Park,South-Eastern Metropolitan,31,695000,733212,7.5,-37.97231,145.18022
+North Melbourne,Northern Metropolitan,97,810000,881085,11.9,-37.80047,144.9475
+North Warrandyte,Eastern Metropolitan,3,902000,990138,13.5,-37.72582,145.20868
+Northcote,Northern Metropolitan,274,1277500,1270802.5,10.7,-37.77315,145.0004
+Notting Hill,Southern Metropolitan,9,1075000,999916,4.5,-37.90556,145.14698
+Nunawading,Eastern Metropolitan,43,1002000,1024163,8.8,-37.81376,145.1764
+Oak Park,Northern Metropolitan,78,845000,855726,8.1,-37.71656,144.916805
+Oakleigh,Southern Metropolitan,59,1145000,1120942,12.2,-37.90191,145.0977
+Oakleigh East,Southern Metropolitan,18,1165000,1185641.5,6.699999999999999,-37.902045,145.116075
+Oakleigh South,South-Eastern Metropolitan,82,990500,1017435,8.5,-37.9238,145.08787
+Officer,Eastern Victoria,4,576500,659385,11.2,-38.068799999999996,145.42936
+Ormond,Southern Metropolitan,98,1187000,1168938,11.899999999999999,-37.903495,145.0426
+Pakenham,Eastern Victoria,11,493000,609074,20.4,-38.07646,145.46784
+Parkdale,South-Eastern Metropolitan,55,1180000,1101867,13.6,-37.99309,145.08358
+Parkville,Northern Metropolitan,36,1307500,1125711,21.85,-37.7864,144.9572
+Pascoe Vale,Northern Metropolitan,221,780000,804620,9.7,-37.7251,144.9397
+Patterson Lakes,South-Eastern Metropolitan,4,670000,665744,4,-38.07868,145.14743000000001
+Plenty,Northern Victoria,1,1340000,802315,40.1,-37.67531,145.11988
+Plumpton,Western Metropolitan,1,625500,649290,3.8,-37.71429,144.72492
+Point Cook,Western Metropolitan,77,655000,652083,8,-37.89869,144.7394
+Port Melbourne,Southern Metropolitan,196,1215000,1194186.5,11.7,-37.838195,144.9403
+Prahran,Southern Metropolitan,156,1205000,1206556.5,12.3,-37.851659999999995,145.002815
+Preston,Northern Metropolitan,324,918750,930064.5,10.25,-37.73895,145.00685
+Princes Hill,Northern Metropolitan,13,1575000,1382183,17.1,-37.7828,144.96755
+Research,Eastern Metropolitan,3,900000,856362,4.8,-37.70222,145.18138
+Reservoir,Northern Metropolitan,500,730000,765226.5,9.4,-37.71295,145.00986999999998
+Richmond,Northern Metropolitan,334,1112500,1151121,11.25,-37.82046,145.00187499999998
+Riddells Creek,Northern Victoria,3,817000,707746,13.2,-37.45709,144.68045
+Ringwood,Eastern Metropolitan,45,955000,930658,13.2,-37.80982,145.23473
+Ringwood East,Eastern Metropolitan,30,895000,888870,8.600000000000001,-37.812205000000006,145.25223
+Ringwood North,Eastern Metropolitan,23,965000,1015699,9.4,-37.79739,145.22562
+Ripponlea,Southern Metropolitan,11,655000,600388,9,-37.8788,144.9954
+Rockbank,Western Metropolitan,2,507500,587157.5,35.95,-37.733745,144.66532999999998
+Rosanna,Eastern Metropolitan,86,1020000,1017502.5,12.649999999999999,-37.739155,145.07
+Rowville,South-Eastern Metropolitan,25,930000,954398,4.4,-37.92502,145.24796
+Roxburgh Park,Northern Metropolitan,59,566000,559894,9.1,-37.62909,144.9273
+Sandhurst,South-Eastern Metropolitan,3,645000,657922,1.4,-38.0817,145.19654
+Sandringham,Southern Metropolitan,53,1750000,1612185,11.5,-37.9524,145.01634
+Scoresby,Eastern Metropolitan,12,951000,969453.5,4.6,-37.89113999999999,145.225345
+Seabrook,Western Metropolitan,5,590000,625574,11.7,-37.87896,144.75625
+Seaford,South-Eastern Metropolitan,31,780000,750185,7.9,-38.10471,145.13668
+Seaholme,Western Metropolitan,11,1105000,916477,16.6,-37.86411,144.84389
+Seddon,Western Metropolitan,83,965000,976256,11.6,-37.8064,144.8902
+Silvan,Eastern Victoria,2,1077500,829153,23,-37.839839999999995,145.45027499999998
+Skye,South-Eastern Metropolitan,4,537849,610216.5,10.45,-38.099365000000006,145.20045
+South Kingsville,Western Metropolitan,27,835000,815470,13,-37.83053,144.8711
+South Melbourne,Southern Metropolitan,122,1250000,1373442,14.95,-37.835505,144.962255
+South Morang,Northern Metropolitan,69,637500,656238,7.5,-37.63634,145.08635
+South Yarra,Southern Metropolitan,250,826500,776257,13.7,-37.83983,144.99145
+Southbank,Southern Metropolitan,45,592500,608490,8.6,-37.8267,144.96648
+Spotswood,Western Metropolitan,36,946000,979101.5,10.45,-37.828025,144.8784
+Springvale,South-Eastern Metropolitan,28,795000,854133,9.75,-37.942715,145.155705
+Springvale South,South-Eastern Metropolitan,5,780500,840576,10.7,-37.9748,145.15213
+St Albans,Western Metropolitan,73,635000,629358,7.3,-37.74515,144.80459
+St Helena,Eastern Metropolitan,9,910000,926609,4.8,-37.68969,145.13166
+St Kilda,Southern Metropolitan,225,586500,588163,14.7,-37.8641,144.9821
+Strathmore,Western Metropolitan,101,1220000,1139734,12.8,-37.7345,144.917
+Strathmore Heights,Western Metropolitan,8,940999.5,859766,8.05,-37.713570000000004,144.8966
+Sunbury,Western Metropolitan,114,520000,530308.5,8.3,-37.578630000000004,144.71617
+Sunshine,Western Metropolitan,152,732500,725476,9.2,-37.78808,144.83808
+Sunshine North,Western Metropolitan,90,657500,693549,8.8,-37.7692,144.835035
+Sunshine West,Western Metropolitan,131,622500,652532,9.6,-37.7914,144.80984
+Surrey Hills,Southern Metropolitan,162,1707500,1694997,12.05,-37.8275,145.096745
+Sydenham,Western Metropolitan,17,620000,640014,6.3,-37.70063,144.7631
+Tarneit,Western Metropolitan,26,520500,520848.5,7.800000000000001,-37.847155,144.66481
+Taylors Hill,Western Metropolitan,27,690000,682897,3.8,-37.715,144.75072
+Taylors Lakes,Western Metropolitan,47,725000,726318,6.4,-37.7021,144.78587
+Templestowe,Eastern Metropolitan,55,1450000,1379430,12.2,-37.76073,145.15528
+Templestowe Lower,Eastern Metropolitan,127,1204000,1244023,8.6,-37.7656,145.112
+The Basin,Eastern Metropolitan,4,580600,727769.5,26.85,-37.861355,145.30876
+Thomastown,Northern Metropolitan,64,654000,670463.5,7.85,-37.679215,145.01035
+Thornbury,Northern Metropolitan,203,1080000,1072539,9,-37.7583,145.0062
+Toorak,Southern Metropolitan,119,950000,970241,19.7,-37.84266,145.0126
+Travancore,Western Metropolitan,14,1100000,1046073,9.75,-37.781490000000005,144.935335
+Truganina,Western Metropolitan,16,570500,559152.5,7.2,-37.84434,144.7194
+Tullamarine,Western Metropolitan,38,633500,646050.5,6.699999999999999,-37.69816,144.87751500000002
+Upwey,Eastern Victoria,2,825000,845354,23.05,-37.912409999999994,145.327405
+Vermont,Eastern Metropolitan,29,1060000,1080402,7.5,-37.83523,145.19828
+Vermont South,Eastern Metropolitan,31,1203000,1189817,7.5,-37.85562,145.1842
+Viewbank,Eastern Metropolitan,62,960000,1001430.5,6.95,-37.736545,145.08955
+Wallan,Northern Victoria,10,462500,532711,15.8,-37.407985,144.977655
+Wandin North,Eastern Victoria,1,1150000,794662,30.9,-37.77,145.4147
+Wantirna,Eastern Metropolitan,33,975000,1064926,13.1,-37.85298,145.23028
+Wantirna South,Eastern Metropolitan,44,1050000,1115052,9.1,-37.876115,145.2312
+Warrandyte,Eastern Metropolitan,10,1181000,1208425,15.600000000000001,-37.74525,145.20807
+Warranwood,Eastern Metropolitan,2,1032500,1080949,4.65,-37.773205000000004,145.24752999999998
+Waterways,South-Eastern Metropolitan,4,1248500,1077314.5,14.2,-38.012924999999996,145.13135
+Watsonia,Northern Metropolitan,73,761000,761193,8.3,-37.7115,145.08191
+Watsonia North,Northern Metropolitan,22,762500,787607.5,7.2,-37.69876,145.08723
+Wattle Glen,Northern Victoria,1,835000,802602,3.9,-37.66773,145.1824
+Werribee,Western Metropolitan,124,504500,536634,9.1,-37.893375,144.65749
+Werribee South,Western Metropolitan,1,640000,829256,29.6,-37.94082,144.72156
+West Footscray,Western Metropolitan,145,850000,859271,11.5,-37.7961,144.8707
+West Melbourne,Northern Metropolitan,43,1055000,1119015,14,-37.8082,144.94632
+Westmeadows,Northern Metropolitan,34,616000,635634,7.55,-37.678405,144.88896
+Wheelers Hill,South-Eastern Metropolitan,59,1184000,1185326,9.7,-37.9077,145.18419
+Whittlesea,Northern Victoria,3,505000,598665,20.1,-37.51232,145.11501
+Wildwood,Western Metropolitan,1,1030000,643545,37.5,-37.604,144.80604
+Williams Landing,Western Metropolitan,6,585000,639801.5,18.049999999999997,-37.856134999999995,144.740215
+Williamstown,Western Metropolitan,153,1285000,1200530,13.5,-37.8608,144.893
+Williamstown North,Western Metropolitan,22,871500,979112,12.6,-37.856015,144.88166
+Windsor,Southern Metropolitan,73,900000,1055434,12,-37.8554,144.9972
+Wollert,Northern Metropolitan,43,600000,596372,7.5,-37.61387,145.03301
+Wonga Park,Eastern Victoria,2,1357500,956549.5,25.700000000000003,-37.745995,145.28228000000001
+Wyndham Vale,Western Metropolitan,31,475000,494343,7.1,-37.89087,144.62082
+Yallambie,Northern Metropolitan,30,805000,810755.5,8.45,-37.72795,145.1001
+Yarra Glen,Northern Victoria,1,620000,620190,0,-37.65391,145.37389
+Yarraville,Western Metropolitan,216,950500,986272.5,13.3,-37.8172,144.88580000000002
